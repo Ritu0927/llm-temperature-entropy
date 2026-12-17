@@ -1,0 +1,9 @@
+model,mean_first_disorder
+GPT-2 Medium,0.13
+GPT-Neo 1.3B,0.145
+Gemma 2 2B,0.115
+Mamba 1.4B,0.175
+OLMo 2 1B,0.12
+Phi-3.5 Mini,0.005
+Pythia 1.4B,0.255
+Qwen2.5 1.5B,0.085
